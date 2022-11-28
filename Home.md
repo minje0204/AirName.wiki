@@ -25,7 +25,7 @@
 
   - 기획배경
 <p align="center">
-<img src="https://user-images.githubusercontent.com/32082727/204174376-10e20b26-435f-4e28-ba2c-36dcf7f5e8e5.png" width="1266" height="541" alt="기획배경">
+<img src="https://user-images.githubusercontent.com/32082727/204174376-10e20b26-435f-4e28-ba2c-36dcf7f5e8e5.png" width="1013" height="433" alt="기획배경">
 </p> <br>  
 
   - UCC (클릭하시면 시청가능합니다!)
