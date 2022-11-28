@@ -29,7 +29,7 @@
 </p> <br>  
 
   - UCC (클릭하시면 시청가능합니다!)
-<a href="https://lab.ssafy.com/s07-final/S07P31A401/-/raw/develop/images/talkv_high.mp4" rel="UCC"><p align="center"><img src="https://user-images.githubusercontent.com/32082727/203727892-e079e4b6-646c-41b9-84f6-229dad6b0120.png" width="736" height="441" alt="UCC"></p></a>
+<a href="https://lab.ssafy.com/s07-bigdata-recom-sub2/S07P22A108/-/raw/main/exec/ucc.mp4" rel="UCC"><p align="center"><img src="https://user-images.githubusercontent.com/32082727/204175955-f0f29828-f806-4d32-ae42-7e61adb6da47.png" width="1007" height="476" alt="UCC"></p></a>
 
 ## 3️⃣ 서비스 소개  
 
