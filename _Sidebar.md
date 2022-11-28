@@ -11,7 +11,7 @@
 [**팀규칙**](팀규칙)
 - [Ground Rule](GroundRule)
 - [Git convention](GitConvention)
-- [네이밍컨벤션](개발컨벤션)
+- [네이밍컨벤션](네이밍컨벤션)
 ---
 [**기술문서**](기술문서)
 - [API문서](API문서)
