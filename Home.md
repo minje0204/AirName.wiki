@@ -41,4 +41,4 @@
 - 이름 리포트
 
 ## 4️⃣ 아키텍쳐
-<p align="center"><img src="./images/arc.png" width="736" height="441" alt="UCC"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/32082727/204174809-54d184f9-ea1f-404d-bb3f-fa1fbeb169b2.png" width="997" height="518" alt="arch"></p>
